@@ -4,9 +4,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Android 14+](https://img.shields.io/badge/Android-14%2B-green.svg)
 
-**Dùng 2 tài khoản Zalo (hoặc app bất kỳ) trên một điện thoại, ngay cả khi máy không cho nhân bản app đó.**
+**Dùng 2 tài khoản cho bất kỳ app nào trên một điện thoại (Zalo, Messenger, Telegram, game…), kể cả khi máy không cho nhân bản app đó.**
 
-Clone Launcher đưa app vào **bản nhân bản** (clone profile, tính năng có sẵn của Android 14 trở lên) và ghim icon của nó ra màn hình chính. Ví dụ: Zalo thứ hai trên Motorola bản Việt Nam, nơi mục nhân bản của máy có Facebook, WhatsApp, Viber nhưng không có Zalo.
+Từ Android 14, hệ thống đã có sẵn tính năng nhân bản app (clone profile). Nhưng trên các máy chạy Android gốc của Google như **Motorola, Sony, Pixel**, tính năng này bị giới hạn: máy chỉ cho nhân bản vài app trong danh sách của hãng, hoặc không có tính năng này trong Cài đặt. Kể cả khi đưa được app vào bản nhân bản, launcher của máy vẫn có thể chặn không cho hiện icon.
+
+**Clone Launcher** mở khoá tính năng có sẵn đó: đưa bất kỳ app nào vào bản nhân bản và ghim icon của bản nhân bản ra màn hình chính. Không cần root, làm ngay trên điện thoại nhờ Shizuku.
+
+Ví dụ thực tế: trên Motorola bản Việt Nam, mục nhân bản của máy có Facebook, WhatsApp, Viber nhưng không có Zalo. Với Clone Launcher, bạn có thêm icon "Zalo 2" để đăng nhập tài khoản Zalo thứ hai.
 
 [English](README.en.md)
 
@@ -16,7 +20,7 @@ Clone Launcher đưa app vào **bản nhân bản** (clone profile, tính năng 
 
 ## Tính năng
 
-- **Ghim icon "Zalo 2"** ra màn hình chính. Launcher của máy không xoá được icon này.
+- **Ghim icon bản nhân bản** (ví dụ "Zalo 2", "Messenger 2") ra màn hình chính. Launcher của máy không xoá được icon này.
 - **Làm hết trên một điện thoại** nhờ Shizuku: tạo bản nhân bản, thêm app, gỡ app. Không cần PC.
 - **Không có Shizuku vẫn dùng được**: app chép sẵn lệnh ADB để bạn chạy trên PC.
 - **Thiết lập 5 bước** ngay trong app, mỗi bước tự đánh dấu khi xong.
@@ -25,11 +29,17 @@ Clone Launcher đưa app vào **bản nhân bản** (clone profile, tính năng 
 - **Tiếng Việt và tiếng Anh.**
 - **Không xin quyền Internet**, mã nguồn mở.
 
+## Máy phù hợp
+
+- **Phù hợp:** máy Android gốc hoặc gần gốc, Android 14 trở lên: Motorola, Sony, Pixel…
+- **Không hỗ trợ:** Samsung, do giới hạn riêng của Samsung về số profile.
+- **Không cần dùng:** máy nội địa Trung Quốc (Xiaomi, OPPO, vivo, realme, Honor…), vì đã có sẵn tính năng nhân bản cho hầu hết app.
+
 ## Máy đã thử
 
 | Máy | Android | Ghi chú |
 |---|---|---|
-| Motorola Signature (firmware Việt Nam) | 17 | Launcher gốc ẩn Zalo nhân bản, Clone Launcher ghim được |
+| Motorola Signature (firmware Việt Nam) | 17 | Launcher gốc ẩn app nhân bản ngoài danh sách của hãng (ví dụ Zalo), Clone Launcher ghim được |
 | Sony SO-53D | 15 | Máy không có mục nhân bản trong Cài đặt, tạo bằng Shizuku |
 
 Máy bạn chạy được? Hãy [báo lại](../../issues/new?template=device_report.md) để mọi người biết.
@@ -61,15 +71,15 @@ Sau mỗi lần khởi động lại máy, Shizuku dừng. Chỉ cần bật l�
 Nếu máy đã có bản nhân bản thì bước này tự xong. Nếu chưa, có 2 cách:
 
 - **Cách 1, bằng Shizuku** (mọi máy Android 14 trở lên): bấm **Tạo bản nhân bản**.
-- **Cách 2, qua Cài đặt của máy** (Motorola, Samsung...): nhân bản một app có sẵn trong danh sách của máy, ví dụ Facebook. **Giữ lại bản nhân bản đó**, vì xoá đi thì máy có thể xoá luôn cả Zalo 2.
+- **Cách 2, qua Cài đặt của máy** (máy có mục nhân bản, ví dụ Motorola): nhân bản một app có sẵn trong danh sách của máy, ví dụ Facebook. **Giữ lại bản nhân bản đó**, vì xoá đi thì máy có thể xoá luôn mọi app bạn đã thêm vào bản nhân bản.
 
 ### Bước 3. Thêm app
 
-Mở tab **Thêm app**, tìm app (ví dụ "zalo"), bấm **Thêm**. App được nhân bản từ bản đang cài, không tải lại, không cần đăng nhập Play Store.
+Mở tab **Thêm app**, tìm app muốn nhân bản (ví dụ "zalo"), bấm **Thêm**. Có thể tích nhiều app rồi thêm một lần. App được nhân bản từ bản đang cài, không tải lại, không cần đăng nhập Play Store.
 
 ### Bước 4. Ghim icon
 
-Mở tab **Trong clone**, bấm **Ghim** cạnh app, đặt tên (mặc định "Zalo 2"), rồi chọn **Thêm** khi máy hỏi. Bấm icon là mở bản nhân bản, đăng nhập tài khoản thứ hai.
+Mở tab **Trong clone**, bấm **Ghim** cạnh app, đặt tên (mặc định là tên app kèm số 2, ví dụ "Zalo 2"), rồi chọn **Thêm** khi máy hỏi. Bấm icon là mở bản nhân bản, đăng nhập tài khoản thứ hai.
 
 ### Bước 5. Tắt gỡ lỗi
 
@@ -84,7 +94,7 @@ Nhiều app ngân hàng và ví điện tử ở Việt Nam **phát hiện Tuỳ
 
 ## Dùng với PC thay cho Shizuku
 
-Khi Shizuku chưa chạy, nút **Thêm** đổi thành **Chép lệnh**. App chép sẵn lệnh đúng với máy của bạn, ví dụ:
+Khi Shizuku chưa chạy, nút **Thêm** đổi thành **Chép lệnh**. App chép sẵn lệnh đúng với máy của bạn, ví dụ với Zalo:
 
 ```
 adb shell pm install-existing --user 10 com.zing.zalo
@@ -97,7 +107,7 @@ Dán vào PowerShell (hoặc Terminal) trên PC đang cắm máy, chạy, rồi 
 - **Gỡ một app khỏi bản nhân bản:** tab **Trong clone**, bấm **⋮** cạnh app, chọn **Gỡ khỏi bản nhân bản**. App ở máy chính không bị ảnh hưởng, nhưng dữ liệu của bản nhân bản sẽ mất.
 - **Xoá icon:** nhấn giữ icon trên màn hình chính, chọn **Xoá**.
 
-> **Cẩn thận:** icon "Zalo 2" là shortcut **của Clone Launcher**. Nhấn giữ icon rồi chọn **Thông tin ứng dụng** hay **Gỡ cài đặt** sẽ là của Clone Launcher, không phải Zalo 2. Đây là giới hạn của Android. Muốn xem hoặc gỡ bản nhân bản, vào Clone Launcher, bấm **⋮** cạnh app.
+> **Cẩn thận:** icon bản nhân bản (ví dụ "Zalo 2") là shortcut **của Clone Launcher**. Nhấn giữ icon rồi chọn **Thông tin ứng dụng** hay **Gỡ cài đặt** sẽ là của Clone Launcher, không phải của app nhân bản. Đây là giới hạn của Android. Muốn xem hoặc gỡ bản nhân bản, vào Clone Launcher, bấm **⋮** cạnh app.
 
 ### Gỡ Clone Launcher thì sao?
 
@@ -109,12 +119,12 @@ Dán vào PowerShell (hoặc Terminal) trên PC đang cắm máy, chạy, rồi 
 
 Cài lại Clone Launcher thì app tự nhận ra bản nhân bản cũ, bấm **Ghim** lại là xong, không cần đăng nhập lại.
 
-Muốn xoá hẳn Zalo 2 thì gỡ nó **trước khi** gỡ Clone Launcher. Muốn xoá cả bản nhân bản: `adb shell pm remove-user N` (mọi app và dữ liệu trong đó sẽ mất).
+Muốn xoá hẳn một app nhân bản thì gỡ nó **trước khi** gỡ Clone Launcher. Muốn xoá cả bản nhân bản: `adb shell pm remove-user N` (mọi app và dữ liệu trong đó sẽ mất).
 
 ## Câu hỏi thường gặp
 
 **Bản nhân bản khác Work Profile (Island, Shelter) hay Private Space thế nào?**
-Bản nhân bản nhẹ nhất: không có app quản lý chạy nền, luôn nhận thông báo, dùng chung ảnh và file với máy chính. Work Profile tách hẳn dữ liệu và kèm nhiều app hệ thống hơn. Private Space khoá lại thì app dừng, không nhận thông báo, nên không hợp cho Zalo thứ hai.
+Bản nhân bản nhẹ nhất: không có app quản lý chạy nền, luôn nhận thông báo, dùng chung ảnh và file với máy chính. Work Profile tách hẳn dữ liệu và kèm nhiều app hệ thống hơn. Private Space khoá lại thì app dừng, không nhận thông báo, nên không hợp cho app nhắn tin thứ hai.
 
 **Vì sao trong bản nhân bản có sẵn Gboard, Play Store, Chrome...?**
 Android tự bật các app hệ thống mà bản nhân bản cần, ví dụ bàn phím để gõ chữ, Google Play Services để nhận thông báo. Chúng dùng chung APK với máy chính nên không tốn thêm dung lượng cài đặt. Clone Launcher ẩn nhóm này và không cho gỡ để tránh gỡ nhầm.
@@ -122,7 +132,7 @@ Android tự bật các app hệ thống mà bản nhân bản cần, ví dụ b
 **Vì sao ID bản nhân bản của tôi là 11 hay 13 chứ không phải 10?**
 Android cấp ID tăng dần và không dùng lại ngay ID của profile đã xoá. Máy từng có work profile hay bản nhân bản cũ sẽ ra số lớn hơn. Không ảnh hưởng gì, app luôn đọc ID thực tế.
 
-**Cập nhật Zalo thì Zalo 2 có được cập nhật không?**
+**Cập nhật app ở máy chính thì bản nhân bản có được cập nhật không?**
 Có. Hai bản dùng chung một APK.
 
 **Có an toàn không?**

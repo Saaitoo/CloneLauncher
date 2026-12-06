@@ -4,15 +4,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Android 14+](https://img.shields.io/badge/Android-14%2B-green.svg)
 
-**Run a second copy of any app on one phone, even when your phone's built-in app cloning doesn't list it.**
+**Use two accounts in any app on one phone (Zalo, Messenger, Telegram, games…), even when your phone won't clone that app.**
 
-Clone Launcher puts apps into Android's **clone profile** (built into Android 14 and later) and pins their icons to your home screen. It was made for running a second Zalo account on a Vietnamese-firmware Motorola, whose cloning menu offers Facebook, WhatsApp and Viber but not Zalo.
+Android 14+ has built-in app cloning (the clone profile). But stock-Android phones such as **Motorola, Sony and Pixel** limit it: they only allow a few apps from the manufacturer's list, or hide the feature from Settings entirely. Even when an app gets into the clone profile, the stock launcher may refuse to show its icon.
+
+**Clone Launcher** unlocks that built-in feature: put any app into the clone profile and pin the clone's icon to your home screen. No root, everything on the phone with Shizuku.
+
+Real-world example: on a Vietnamese-firmware Motorola, the cloning menu offers Facebook, WhatsApp and Viber but not Zalo. Clone Launcher adds a "Zalo 2" icon for a second Zalo account.
 
 [Tiếng Việt](README.md)
 
 ## Features
 
-- **Pin a "Zalo 2" icon** to the home screen. The stock launcher can't remove it.
+- **Pin the clone's icon** (e.g. "Zalo 2", "Messenger 2") to the home screen. The stock launcher can't remove it.
 - **Do everything on one phone** with Shizuku: create the clone profile, add apps, remove apps. No PC needed.
 - **Works without Shizuku too**: the app copies ready-made ADB commands for you to run on a PC.
 - **5-step setup** inside the app, each step ticks itself off when done.
@@ -21,11 +25,17 @@ Clone Launcher puts apps into Android's **clone profile** (built into Android 14
 - **English and Vietnamese** interface.
 - **No Internet permission**, open source.
 
+## Which phones
+
+- **Suitable:** stock or near-stock Android 14+: Motorola, Sony, Pixel…
+- **Not supported:** Samsung (its own limit on profiles).
+- **Not needed:** Chinese-brand phones (Xiaomi, OPPO, vivo, realme, Honor…), which already let you clone most apps.
+
 ## Tested devices
 
 | Device | Android | Notes |
 |---|---|---|
-| Motorola Signature (Vietnam firmware) | 17 | Stock launcher hides cloned Zalo; Clone Launcher pins it |
+| Motorola Signature (Vietnam firmware) | 17 | Stock launcher hides clones not on the maker's list (e.g. Zalo); Clone Launcher pins them |
 | Sony SO-53D | 15 | No cloning menu in Settings; profile created with Shizuku |
 
 Works on your phone? Please [report it](../../issues/new?template=device_report.md).
@@ -48,7 +58,7 @@ On first launch the app asks for a language, then shows a **Setup** card with 5 
 
 ### Without Shizuku
 
-The **Add** buttons become **Copy command**. Run the copied command on a PC with the phone connected, for example:
+The **Add** buttons become **Copy command**. Run the copied command on a PC with the phone connected, for example for Zalo:
 
 ```
 adb shell pm install-existing --user 10 com.zing.zalo
