@@ -16,8 +16,12 @@ Real-world example: on a Vietnamese-firmware Motorola, the cloning menu offers F
 
 ## Features
 
-- **Pin the clone's icon** (e.g. "Zalo 2", "Messenger 2") to the home screen. The stock launcher can't remove it.
-- **Do everything on one phone** with Shizuku: create the clone profile, add apps, remove apps. No PC needed.
+- **Clone any app**, including apps your phone's cloning list leaves out:
+  - **Create the clone profile**, even on phones with no cloning option in Settings, such as Sony and Pixel.
+  - **Add apps to the clone** with one tap. The installed app is reused, nothing is downloaded. Add several at once.
+  - **Remove apps from the clone** when you no longer need them.
+- **Pin the clone's icon** (e.g. "Zalo 2", "Messenger 2") to the home screen. The stock launcher can't hide or remove it.
+- **Do everything on one phone** with Shizuku. No PC, no root.
 - **Works without Shizuku too**: the app copies ready-made ADB commands for you to run on a PC.
 - **5-step setup** inside the app, each step ticks itself off when done.
 - **Debugging warning**: many banking apps refuse to run while Developer options are on, so the app reminds you and turns them all off in one tap.

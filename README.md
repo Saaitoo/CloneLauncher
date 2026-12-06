@@ -20,8 +20,12 @@ Ví dụ thực tế: trên Motorola bản Việt Nam, mục nhân bản của m
 
 ## Tính năng
 
-- **Ghim icon bản nhân bản** (ví dụ "Zalo 2", "Messenger 2") ra màn hình chính. Launcher của máy không xoá được icon này.
-- **Làm hết trên một điện thoại** nhờ Shizuku: tạo bản nhân bản, thêm app, gỡ app. Không cần PC.
+- **Nhân bản bất kỳ app nào**, kể cả app không có trong danh sách nhân bản của máy:
+  - **Tạo bản nhân bản** (clone profile) ngay cả trên máy không có tính năng nhân bản trong Cài đặt, như Sony, Pixel.
+  - **Thêm app vào bản nhân bản** chỉ với một nút bấm. App được nhân bản từ bản đang cài, không tải lại. Thêm nhiều app một lần được.
+  - **Gỡ app khỏi bản nhân bản** khi không cần nữa.
+- **Ghim icon bản nhân bản** (ví dụ "Zalo 2", "Messenger 2") ra màn hình chính. Launcher của máy không ẩn hay xoá được icon này.
+- **Làm hết trên một điện thoại** nhờ Shizuku. Không cần PC, không cần root.
 - **Không có Shizuku vẫn dùng được**: app chép sẵn lệnh ADB để bạn chạy trên PC.
 - **Thiết lập 5 bước** ngay trong app, mỗi bước tự đánh dấu khi xong.
 - **Cảnh báo gỡ lỗi**: app ngân hàng ở Việt Nam chặn máy bật Tuỳ chọn nhà phát triển, nên app nhắc và có nút tắt hết trong một lần.

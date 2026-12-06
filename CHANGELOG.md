@@ -4,6 +4,7 @@
 
 Bản phát hành đầu tiên.
 
+- Nhân bản bất kỳ app nào: tạo bản nhân bản (clone profile) kể cả trên máy không có tính năng nhân bản trong Cài đặt, thêm và gỡ app trong bản nhân bản.
 - Ghim icon cho app trong clone profile (hồ sơ nhân bản) ra màn hình chính, kể cả app mà máy không cho nhân bản hoặc launcher của máy không cho hiện (ví dụ Zalo trên Motorola bản Việt Nam).
 - Thiết lập 5 bước ngay trong app: bật Shizuku, tạo bản nhân bản, thêm app, ghim icon, tắt gỡ lỗi. Mỗi bước tự đánh dấu khi xong.
 - Tạo bản nhân bản, thêm và gỡ app ngay trên điện thoại qua Shizuku. Không có Shizuku thì app chép sẵn lệnh ADB để chạy trên PC.
