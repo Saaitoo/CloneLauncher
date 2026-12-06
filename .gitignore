@@ -1,0 +1,25 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Khoá ký bản release: KHÔNG commit, nhưng phải sao lưu (mất là không cập nhật được app)
+/keystore.properties
+*.jks
+*.keystore
+
+# APK phát hành đưa lên GitHub Releases, không để trong mã nguồn
+/release/
+*.apk
+*.aab
+
+# Ghi chú riêng cho Claude Code (có đường dẫn trên máy cá nhân). Bản công khai: docs/TECHNICAL.md
+/CLAUDE.md

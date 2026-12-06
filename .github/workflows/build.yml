@@ -1,0 +1,34 @@
+# Tự build APK debug mỗi khi đẩy code lên nhánh main hoặc có pull request,
+# để biết ngay code trên GitHub còn build được không. APK nằm ở mục Artifacts của mỗi lần chạy.
+# Bản phát hành (đã ký) vẫn build trên máy cá nhân rồi đưa lên Releases, vì khoá ký không đưa lên GitHub.
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build APK debug
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --stacktrace
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CloneLauncher-debug
+          path: app/build/outputs/apk/debug/*.apk
+          retention-days: 14

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tiếng Việt. Bản gốc tiếng Anh ở values/strings.xml: thêm chuỗi mới thì thêm ở cả hai file. -->
+<resources>
+    <!-- Ngôn ngữ & cài đặt -->
+    <string name="settings">Cài đặt</string>
+    <string name="settings_language">Ngôn ngữ</string>
+
+    <!-- Chung -->
+    <string name="refresh">Làm mới</string>
+    <string name="details">Chi tiết</string>
+    <string name="copy">Chép</string>
+    <string name="close">Đóng</string>
+    <string name="cancel">Huỷ</string>
+    <string name="later">Để sau</string>
+    <string name="action_done">%1$s: xong</string>
+    <string name="action_failed">%1$s không được</string>
+    <string name="copied">Đã chép %1$s</string>
+    <string name="log_ok">OK</string>
+    <string name="log_error">LỖI</string>
+    <string name="log_code">(mã %1$d)</string>
+    <string name="n_apps">%1$d app</string>
+
+    <!-- Các bước -->
+    <string name="step_shizuku">Bật Shizuku</string>
+    <string name="step_profile">Tạo bản nhân bản (clone profile)</string>
+    <string name="step_add">Thêm app vào bản nhân bản</string>
+    <string name="step_pin">Ghim icon ra màn hình chính</string>
+    <string name="step_debug">Tắt gỡ lỗi</string>
+    <string name="setup_done">✓ Đã thiết lập xong</string>
+    <string name="setup_progress">Thiết lập (%1$d/%2$d)</string>
+    <string name="collapse">Thu gọn</string>
+    <string name="show_steps">Xem các bước</string>
+    <string name="debug_line">⚠ Máy đang bật gỡ lỗi (cần cho Shizuku). Làm xong các bước, bước 5 sẽ giúp tắt đi để app ngân hàng chạy bình thường.</string>
+
+    <string name="step_add_text">Mở tab \"Thêm app\", tìm app (ví dụ Zalo) rồi bấm Thêm. App được nhân bản từ bản đang cài, không tải lại, không cần đăng nhập Play Store.</string>
+    <string name="step_add_button">Đi tới Thêm app</string>
+    <string name="step_pin_text">Trong tab \"Trong clone\", bấm Ghim cạnh app. Icon (ví dụ \"Zalo 2\") sẽ hiện trên màn hình chính, bấm vào là mở bản nhân bản. Icon này không bị launcher của máy xoá.</string>
+    <string name="step_pin_button">Đi tới danh sách</string>
+
+    <!-- Bước 1: Shizuku -->
+    <string name="shizuku_ready">Shizuku đang chạy (%1$s). App có thể tạo bản nhân bản, thêm và gỡ app ngay trên máy.</string>
+    <string name="shizuku_no_permission">Shizuku đang chạy. Bấm Cấp quyền rồi chọn Cho phép (Allow) trong hộp thoại.</string>
+    <string name="grant_permission">Cấp quyền</string>
+    <string name="shizuku_not_running">Shizuku đã cài nhưng chưa chạy. Chỉ cần khi thêm hoặc gỡ app; icon nhân bản không cần Shizuku.\n\n1. Kết nối Wi-Fi.\n2. Bật Tuỳ chọn nhà phát triển (Developer options): chạm 7 lần vào Số bản dựng (Build number) trong Giới thiệu điện thoại. Rồi bật Gỡ lỗi không dây (Wireless debugging).\n3. Lần đầu: trong Shizuku bấm Ghép nối (Pairing). Trong Gỡ lỗi không dây chọn \"Ghép nối thiết bị bằng mã\" (Pair device with pairing code), nhập mã 6 số vào thông báo của Shizuku.\n4. Trong Shizuku bấm Bắt đầu (Start), rồi quay lại đây.</string>
+    <string name="open_shizuku">Mở Shizuku</string>
+    <string name="developer_options">Tuỳ chọn nhà phát triển</string>
+    <string name="shizuku_not_installed">Shizuku (miễn phí) cho phép app này tạo bản nhân bản và thêm app ngay trên điện thoại, không cần PC.</string>
+    <string name="install_shizuku">Cài Shizuku</string>
+    <string name="shizuku_pc_note">Không muốn dùng Shizuku? Các nút sẽ chép lệnh ADB để bạn chạy trên PC.</string>
+
+    <!-- Bước 2: bản nhân bản -->
+    <string name="profile_exists">Máy đã có bản nhân bản.</string>
+    <string name="profile_intro">Bản nhân bản là nơi chứa các app thứ hai như Zalo 2. Chọn một trong hai cách:</string>
+    <string name="profile_way1">Cách 1: tạo bằng Shizuku (mọi máy Android 14 trở lên)</string>
+    <string name="create_profile">Tạo bản nhân bản</string>
+    <string name="profile_need_shizuku">Cần bật Shizuku ở bước 1 trước. Hoặc chạy lệnh trên PC:</string>
+    <string name="copy_adb">Chép lệnh ADB</string>
+    <string name="profile_way2">Cách 2: qua Cài đặt của máy (Motorola, Samsung…)</string>
+    <string name="profile_way2_text">Nhân bản một app có sẵn trong danh sách của máy, ví dụ Facebook. Máy sẽ tự tạo bản nhân bản. Hãy giữ lại bản nhân bản đó, vì xoá đi thì máy có thể xoá luôn cả Zalo 2.\nNếu trang đó báo không có app nào (\"No apps\") hoặc không có trang này, máy bạn không hỗ trợ: dùng cách 1.</string>
+    <string name="open_clone_settings">Mở Cài đặt nhân bản app</string>
+    <string name="clone_settings_not_found">Không mở thẳng được trang nhân bản. Tìm mục \"Cloned apps\" trong trang Ứng dụng.</string>
+    <string name="label_create_command">lệnh tạo bản nhân bản</string>
+    <string name="profile_created">Đã tạo bản nhân bản. Giờ thêm app vào đó.</string>
+    <string name="profile_create_failed">Không tạo được bản nhân bản</string>
+    <string name="user_started">Đã khởi động user %1$s</string>
+    <string name="user_start_failed">LỖI khởi động user %1$s: %2$s</string>
+
+    <!-- Bước 5: gỡ lỗi -->
+    <string name="debug_already_off">Gỡ lỗi đã tắt. App ngân hàng sẽ chạy bình thường.</string>
+    <string name="debug_on_text">Máy đang bật: %1$s. Nhiều app ngân hàng và ví điện tử ở Việt Nam sẽ chặn đăng nhập hoặc chuyển tiền khi thấy chế độ này.\n\nTắt đi thì Shizuku dừng theo, nhưng icon nhân bản vẫn mở bình thường. Chỉ cần bật lại khi muốn thêm hoặc gỡ app.</string>
+    <string name="dev_options_name">Tuỳ chọn nhà phát triển</string>
+    <string name="usb_debugging_name">Gỡ lỗi USB</string>
+    <string name="wireless_debugging_name">Gỡ lỗi không dây</string>
+    <string name="turn_off_all">Tắt hết ngay</string>
+    <string name="open_settings">Mở cài đặt</string>
+    <string name="debug_turned_off">Đã tắt gỡ lỗi. Shizuku dừng theo là bình thường, icon nhân bản vẫn mở được.</string>
+    <string name="debug_partially_off">Chưa tắt hết được. Bấm \"Mở cài đặt\" để tắt thủ công.</string>
+
+    <!-- Icon hỏng -->
+    <string name="broken_title">%1$d icon trên màn hình chính không mở được</string>
+    <string name="broken_will_fix">%1$s: sẽ trỏ sang bản nhân bản hiện tại</string>
+    <string name="broken_gone">%1$s: app không còn, sẽ làm mờ icon</string>
+    <string name="fix">Sửa</string>
+    <string name="fixed_n">Đã sửa %1$d icon.</string>
+    <string name="disabled_n">%1$d icon không còn app, hãy xoá tay trên màn hình chính.</string>
+
+    <!-- Tab & danh sách -->
+    <string name="tab_in_clone">Trong clone (%1$d)</string>
+    <string name="tab_add">Thêm app</string>
+    <string name="search_hint">Tìm app, ví dụ: zalo</string>
+    <string name="add_n">Thêm %1$d app</string>
+    <string name="copy_command_n">Chép lệnh cho %1$d app</string>
+    <string name="label_command_n">lệnh cho %1$d app</string>
+    <string name="clear_selection">Bỏ chọn</string>
+    <string name="list_error">Không đọc được danh sách app</string>
+    <string name="no_user_apps">Chưa có app nào của bạn trong bản nhân bản.</string>
+    <string name="show_system_apps">Hiện app hệ thống (%1$d)</string>
+    <string name="system_apps_note">App hệ thống không gỡ được ở đây, vì bản nhân bản có thể cần chúng (ví dụ Gboard là bàn phím để gõ chữ trong Zalo 2).</string>
+    <string name="shizuku_not_ready_add">Shizuku chưa sẵn sàng nên nút Thêm sẽ chép lệnh để chạy trên PC. Muốn làm ngay trên điện thoại thì bật Shizuku ở bước 1 phía trên.</string>
+    <string name="no_match">Không tìm thấy app nào khớp \"%1$s\".</string>
+    <string name="add">Thêm</string>
+    <string name="copy_command">Chép lệnh</string>
+    <string name="in_clone_badge">Đã có</string>
+    <string name="open">Mở</string>
+    <string name="pin">Ghim</string>
+    <string name="open_x">Mở %1$s</string>
+    <string name="open_info_x">Mở thông tin %1$s</string>
+    <string name="app_info_clone">Thông tin app (bản nhân bản)</string>
+    <string name="remove_from_clone">Gỡ khỏi bản nhân bản</string>
+    <string name="copy_remove_command">Chép lệnh gỡ (chạy trên PC)</string>
+    <string name="label_command">lệnh</string>
+    <string name="label_remove_command">lệnh gỡ</string>
+    <string name="added_ok">Đã thêm %1$s vào bản nhân bản</string>
+    <string name="added_failed">Thêm %1$s không được</string>
+    <string name="added_reactivated">Đã thêm %1$s. Icon cũ trên màn hình chính đã hoạt động lại.</string>
+
+    <!-- Hộp thoại ghim -->
+    <string name="pin_title">Ghim %1$s ra màn hình chính?</string>
+    <string name="pin_text">Bấm vào icon là mở bản nhân bản. Máy sẽ hỏi thêm một lần, chọn Thêm (Add) để xác nhận.</string>
+    <string name="pin_warning">Lưu ý: icon này thuộc Clone Launcher. Nhấn giữ icon rồi chọn \"Thông tin ứng dụng\" (App info) hay \"Gỡ cài đặt\" (Uninstall) sẽ là của Clone Launcher, không phải %1$s. Muốn xem hoặc gỡ bản nhân bản, vào Clone Launcher, bấm ⋮ cạnh app.</string>
+    <string name="pin_name">Tên icon</string>
+    <string name="pin_updated">Đã có icon trên màn hình chính, đã cập nhật icon đó.</string>
+    <string name="pin_failed">Không ghim được</string>
+
+    <!-- Hộp thoại gỡ -->
+    <string name="remove_title">Gỡ %1$s khỏi bản nhân bản?</string>
+    <string name="remove_text">Dữ liệu của bản nhân bản (tài khoản đăng nhập, tin nhắn lưu trên máy) sẽ mất. App ở máy chính không bị ảnh hưởng. Icon đã ghim sẽ bị làm mờ.\n\nĐừng gỡ app đã nhân bản bằng Cài đặt của máy (ví dụ Facebook), vì máy có thể xoá luôn bản nhân bản cùng mọi app trong đó.</string>
+    <string name="remove">Gỡ</string>
+    <string name="removed_ok">Đã gỡ %1$s</string>
+    <string name="removed_failed">Gỡ %1$s không được</string>
+
+    <!-- Nâng cao -->
+    <string name="advanced">Nâng cao</string>
+    <string name="user_id">User ID: %1$s</string>
+    <string name="type_serial">Loại: %1$s · Serial: %2$d</string>
+    <string name="copy_id">Chép ID</string>
+    <string name="label_user_id">user ID</string>
+    <string name="show_package_names">Hiện tên gói</string>
+    <string name="manual_open">Mở thủ công</string>
+    <string name="manual_open_hint">Nhập tên gói (com.zing.zalo) hoặc gói/activity. Dùng khi danh sách bị trống.</string>
+    <string name="open_in_user">Mở trong user %1$s</string>
+
+    <!-- Loại profile -->
+    <string name="type_clone">Clone (nhân bản)</string>
+    <string name="type_work">Work (công việc)</string>
+    <string name="type_private">Private space</string>
+    <string name="type_unknown">Không đọc được loại</string>
+
+    <!-- Lỗi từ CloneRepo / Shizuku -->
+    <string name="err_pin_unsupported">Launcher không hỗ trợ ghim shortcut</string>
+    <string name="err_pin_rejected">Launcher từ chối yêu cầu ghim</string>
+    <string name="err_update_icon">Không cập nhật được icon cũ</string>
+    <string name="err_no_activity">Không tìm thấy activity cho \"%1$s\"</string>
+    <string name="shortcut_disabled">App không còn trong bản nhân bản</string>
+    <string name="err_shizuku_not_ready">Shizuku chưa sẵn sàng</string>
+    <string name="err_shizuku_service">Không kết nối được service của Shizuku</string>
+
+    <!-- Shortcut trung chuyển -->
+    <string name="tramp_broken">Icon này bị lỗi. Hãy xoá nó và ghim lại trong Clone Launcher.</string>
+    <string name="tramp_gone">App này không còn trong bản nhân bản. Mở Clone Launcher để thêm lại, rồi xoá icon này.</string>
+    <string name="tramp_no_activity">App này không có màn hình mở trong bản nhân bản.</string>
+    <string name="tramp_launch_failed">Không mở được app. Thử mở Clone Launcher rồi bấm Mở.\n(%1$s)</string>
+</resources>

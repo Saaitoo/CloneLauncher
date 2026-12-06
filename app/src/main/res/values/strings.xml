@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English (default). Vietnamese lives in values-vi/strings.xml: keep both files in sync. -->
+<resources>
+    <string name="app_name" translatable="false">Clone Launcher</string>
+    <string name="lang_vi" translatable="false">🇻🇳  Tiếng Việt</string>
+    <string name="lang_en" translatable="false">🇬🇧  English</string>
+    <string name="pin_default_name" translatable="false">%1$s 2</string>
+
+    <!-- Language & settings. The picker shows before a language is chosen, so it is bilingual on purpose. -->
+    <string name="lang_pick_title" translatable="false">Chọn ngôn ngữ · Choose your language</string>
+    <string name="lang_pick_subtitle" translatable="false">Có thể đổi lại trong Cài đặt · You can change it later in Settings</string>
+    <string name="settings">Settings</string>
+    <string name="settings_language">Language</string>
+
+    <!-- Common -->
+    <string name="refresh">Refresh</string>
+    <string name="details">Details</string>
+    <string name="copy">Copy</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="later">Later</string>
+    <string name="action_done">%1$s: done</string>
+    <string name="action_failed">%1$s failed</string>
+    <string name="copied">Copied %1$s</string>
+    <string name="log_ok">OK</string>
+    <string name="log_error">ERROR</string>
+    <string name="log_code">(code %1$d)</string>
+    <string name="n_apps">%1$d apps</string>
+
+    <!-- Steps -->
+    <string name="step_shizuku">Turn on Shizuku</string>
+    <string name="step_profile">Create a clone profile</string>
+    <string name="step_add">Add apps to the clone</string>
+    <string name="step_pin">Pin icons to the home screen</string>
+    <string name="step_debug">Turn off debugging</string>
+    <string name="setup_done">✓ Setup complete</string>
+    <string name="setup_progress">Setup (%1$d/%2$d)</string>
+    <string name="collapse">Collapse</string>
+    <string name="show_steps">Show steps</string>
+    <string name="debug_line">⚠ Debugging is on (Shizuku needs it). When you finish, step 5 helps you turn it off so banking apps work normally.</string>
+
+    <string name="step_add_text">Open the \"Add apps\" tab, find an app (e.g. Zalo) and tap Add. The app is cloned from the copy already installed: no download, no Play Store sign-in.</string>
+    <string name="step_add_button">Go to Add apps</string>
+    <string name="step_pin_text">In the \"In clone\" tab, tap Pin next to an app. An icon (e.g. \"Zalo 2\") appears on the home screen and opens the clone. The phone\'s launcher does not remove this icon.</string>
+    <string name="step_pin_button">Go to the list</string>
+
+    <!-- Step 1: Shizuku -->
+    <string name="shizuku_ready">Shizuku is running (%1$s). This app can create the clone profile and add or remove apps right on the phone.</string>
+    <string name="shizuku_no_permission">Shizuku is running. Tap Grant permission, then choose Allow in the dialog.</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="shizuku_not_running">Shizuku is installed but not running. It is only needed to add or remove apps; clone icons work without it.\n\n1. Connect to Wi-Fi.\n2. Turn on Developer options: tap Build number 7 times in About phone. Then turn on Wireless debugging.\n3. First time only: in Shizuku tap Pairing. In Wireless debugging choose \"Pair device with pairing code\" and enter the 6-digit code in Shizuku\'s notification.\n4. In Shizuku tap Start, then come back here.</string>
+    <string name="open_shizuku">Open Shizuku</string>
+    <string name="developer_options">Developer options</string>
+    <string name="shizuku_not_installed">Shizuku (free) lets this app create the clone profile and add apps right on the phone, no PC needed.</string>
+    <string name="install_shizuku">Install Shizuku</string>
+    <string name="shizuku_pc_note">Don\'t want Shizuku? The buttons will copy ADB commands for you to run on a PC.</string>
+
+    <!-- Step 2: clone profile -->
+    <string name="profile_exists">This phone already has a clone profile.</string>
+    <string name="profile_intro">The clone profile holds your second apps, like Zalo 2. Pick one of two ways:</string>
+    <string name="profile_way1">Way 1: create it with Shizuku (any Android 14+ phone)</string>
+    <string name="create_profile">Create clone profile</string>
+    <string name="profile_need_shizuku">Turn on Shizuku in step 1 first. Or run the command on a PC:</string>
+    <string name="copy_adb">Copy ADB command</string>
+    <string name="profile_way2">Way 2: through the phone\'s Settings (Motorola, Samsung…)</string>
+    <string name="profile_way2_text">Clone an app from the phone\'s own list, e.g. Facebook. The phone creates the clone profile. Keep that clone: deleting it may also delete Zalo 2.\nIf that page says there are no apps (\"No apps\") or does not exist, your phone does not support it: use way 1.</string>
+    <string name="open_clone_settings">Open app cloning settings</string>
+    <string name="clone_settings_not_found">Could not open the cloning page directly. Look for \"Cloned apps\" in Apps settings.</string>
+    <string name="label_create_command">clone profile command</string>
+    <string name="profile_created">Clone profile created. Now add apps to it.</string>
+    <string name="profile_create_failed">Could not create the clone profile</string>
+    <string name="user_started">Started user %1$s</string>
+    <string name="user_start_failed">ERROR starting user %1$s: %2$s</string>
+
+    <!-- Step 5: debugging -->
+    <string name="debug_already_off">Debugging is off. Banking apps will work normally.</string>
+    <string name="debug_on_text">Currently on: %1$s. Many banking and e-wallet apps block sign-in or transfers when they see this.\n\nTurning it off also stops Shizuku, but clone icons still open normally. Turn it back on only when you want to add or remove apps.</string>
+    <string name="dev_options_name">Developer options</string>
+    <string name="usb_debugging_name">USB debugging</string>
+    <string name="wireless_debugging_name">Wireless debugging</string>
+    <string name="turn_off_all">Turn all off now</string>
+    <string name="open_settings">Open settings</string>
+    <string name="debug_turned_off">Debugging is off. Shizuku stopping is normal; clone icons still open.</string>
+    <string name="debug_partially_off">Could not turn everything off. Tap \"Open settings\" to do it manually.</string>
+
+    <!-- Broken shortcuts -->
+    <string name="broken_title">%1$d home screen icon(s) don\'t open</string>
+    <string name="broken_will_fix">%1$s: will point to the current clone</string>
+    <string name="broken_gone">%1$s: app is gone, the icon will be greyed out</string>
+    <string name="fix">Fix</string>
+    <string name="fixed_n">Fixed %1$d icon(s).</string>
+    <string name="disabled_n">%1$d icon(s) no longer have an app; remove them from the home screen by hand.</string>
+
+    <!-- Tabs & lists -->
+    <string name="tab_in_clone">In clone (%1$d)</string>
+    <string name="tab_add">Add apps</string>
+    <string name="search_hint">Search apps, e.g. zalo</string>
+    <string name="add_n">Add %1$d apps</string>
+    <string name="copy_command_n">Copy command for %1$d apps</string>
+    <string name="label_command_n">command for %1$d apps</string>
+    <string name="clear_selection">Clear</string>
+    <string name="list_error">Could not read the app list</string>
+    <string name="no_user_apps">None of your apps are in the clone yet.</string>
+    <string name="show_system_apps">Show system apps (%1$d)</string>
+    <string name="system_apps_note">System apps can\'t be removed here, because the clone may need them (e.g. Gboard is the keyboard you type with in Zalo 2).</string>
+    <string name="shizuku_not_ready_add">Shizuku is not ready, so Add will copy a command to run on a PC. To do it on the phone, turn on Shizuku in step 1 above.</string>
+    <string name="no_match">No app matches \"%1$s\".</string>
+    <string name="add">Add</string>
+    <string name="copy_command">Copy command</string>
+    <string name="in_clone_badge">In clone</string>
+    <string name="open">Open</string>
+    <string name="pin">Pin</string>
+    <string name="open_x">Open %1$s</string>
+    <string name="open_info_x">Open info of %1$s</string>
+    <string name="app_info_clone">App info (clone)</string>
+    <string name="remove_from_clone">Remove from clone</string>
+    <string name="copy_remove_command">Copy remove command (run on PC)</string>
+    <string name="label_command">command</string>
+    <string name="label_remove_command">remove command</string>
+    <string name="added_ok">Added %1$s to the clone</string>
+    <string name="added_failed">Could not add %1$s</string>
+    <string name="added_reactivated">Added %1$s. Its old home screen icon works again.</string>
+
+    <!-- Pin dialog -->
+    <string name="pin_title">Pin %1$s to the home screen?</string>
+    <string name="pin_text">Tapping the icon opens the clone. The phone will ask once more: choose Add to confirm.</string>
+    <string name="pin_warning">Note: this icon belongs to Clone Launcher. Long-pressing it and choosing App info or Uninstall acts on Clone Launcher, not %1$s. To view or remove the clone, open Clone Launcher and tap ⋮ next to the app.</string>
+    <string name="pin_name">Icon name</string>
+    <string name="pin_updated">This app already has a home screen icon; it was updated.</string>
+    <string name="pin_failed">Could not pin</string>
+
+    <!-- Remove dialog -->
+    <string name="remove_title">Remove %1$s from the clone?</string>
+    <string name="remove_text">The clone\'s data (signed-in account, messages stored on the phone) will be lost. The app on your main profile is not affected. Pinned icons will be greyed out.\n\nDon\'t remove an app that was cloned through the phone\'s Settings (e.g. Facebook): the phone may delete the whole clone profile with every app in it.</string>
+    <string name="remove">Remove</string>
+    <string name="removed_ok">Removed %1$s</string>
+    <string name="removed_failed">Could not remove %1$s</string>
+
+    <!-- Advanced -->
+    <string name="advanced">Advanced</string>
+    <string name="user_id">User ID: %1$s</string>
+    <string name="type_serial">Type: %1$s · Serial: %2$d</string>
+    <string name="copy_id">Copy ID</string>
+    <string name="label_user_id">user ID</string>
+    <string name="show_package_names">Show package names</string>
+    <string name="manual_open">Open manually</string>
+    <string name="manual_open_hint">Enter a package name (com.zing.zalo) or package/activity. Use this when the list is empty.</string>
+    <string name="open_in_user">Open in user %1$s</string>
+
+    <!-- Profile types -->
+    <string name="type_clone">Clone</string>
+    <string name="type_work">Work</string>
+    <string name="type_private">Private space</string>
+    <string name="type_unknown">Unknown type</string>
+
+    <!-- Errors from CloneRepo / Shizuku -->
+    <string name="err_pin_unsupported">The launcher does not support pinned shortcuts</string>
+    <string name="err_pin_rejected">The launcher rejected the pin request</string>
+    <string name="err_update_icon">Could not update the existing icon</string>
+    <string name="err_no_activity">No activity found for \"%1$s\"</string>
+    <string name="shortcut_disabled">This app is no longer in the clone</string>
+    <string name="err_shizuku_not_ready">Shizuku is not ready</string>
+    <string name="err_shizuku_service">Could not connect to Shizuku\'s service</string>
+
+    <!-- Shortcut trampoline -->
+    <string name="tramp_broken">This icon is broken. Remove it and pin again in Clone Launcher.</string>
+    <string name="tramp_gone">This app is no longer in the clone. Open Clone Launcher to add it again, then remove this icon.</string>
+    <string name="tramp_no_activity">This app has no screen to open in the clone.</string>
+    <string name="tramp_launch_failed">Could not open the app. Open Clone Launcher and tap Open.\n(%1$s)</string>
+</resources>
