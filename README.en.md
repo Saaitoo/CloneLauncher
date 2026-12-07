@@ -6,6 +6,9 @@
 
 **Use two accounts in any app on one phone (Zalo, Messenger, Telegram, games…), even when your phone won't clone that app.**
 
+### [⬇ Download the latest APK](https://github.com/Saaitoo/CloneLauncher/releases/latest)
+Free · Android 14 or later · See [How to use](#how-to-use) below
+
 Android 14+ has built-in app cloning (the clone profile). But stock-Android phones such as **Motorola, Sony and Pixel** limit it: they only allow a few apps from the manufacturer's list, or hide the feature from Settings entirely. Even when an app gets into the clone profile, the stock launcher may refuse to show its icon.
 
 **Clone Launcher** unlocks that built-in feature: put any app into the clone profile and pin the clone's icon to your home screen. No root, everything on the phone with Shizuku.

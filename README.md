@@ -6,6 +6,9 @@
 
 **Dùng 2 tài khoản cho bất kỳ app nào trên một điện thoại (Zalo, Messenger, Telegram, game…), kể cả khi máy không cho nhân bản app đó.**
 
+### [⬇ Tải APK mới nhất](https://github.com/Saaitoo/CloneLauncher/releases/latest)
+Miễn phí · Android 14 trở lên · Hướng dẫn cài ở [phần dưới](#hướng-dẫn)
+
 Từ Android 14, hệ thống đã có sẵn tính năng nhân bản app (clone profile). Nhưng trên các máy chạy Android gốc của Google như **Motorola, Sony, Pixel**, tính năng này bị giới hạn: máy chỉ cho nhân bản vài app trong danh sách của hãng, hoặc không có tính năng này trong Cài đặt. Kể cả khi đưa được app vào bản nhân bản, launcher của máy vẫn có thể chặn không cho hiện icon.
 
 **Clone Launcher** mở khoá tính năng có sẵn đó: đưa bất kỳ app nào vào bản nhân bản và ghim icon của bản nhân bản ra màn hình chính. Không cần root, làm ngay trên điện thoại nhờ Shizuku.
